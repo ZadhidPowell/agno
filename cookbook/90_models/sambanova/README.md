@@ -43,4 +43,4 @@ Sambanova does not support all OpenAIChat features. The following features are n
 - stream_options: include_usage
 - response_format
 
-Please refer to https://community.sambanova.ai/t/open-ai-compatibility/195 for more information.
+Please refer to https://docs.sambanova.ai/docs/en/features/openai-compatibility for more information.
